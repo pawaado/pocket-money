@@ -1542,15 +1542,17 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-11-28T20:03:06+09:00",
+      "lastSuccessfulWriteAt": "2026-11-29T09:04:11+09:00",
       "status": "ok",
-      "note": "既存28件は結果確定済み。帯広最終20:00、高知11・12R、佐賀11・12Rの開催時刻を確認。独立した確率推定と時刻付き直近オッズの裏付けが不足しA/B追加なし。既存記録保持。",
-      "lastRunAt": "2026-11-28T20:03:06+09:00",
+      "note": "東京・京都、水沢・金沢・高知・佐賀・帯広の開催関連出馬表を確認。時刻付き直近オッズと独立した確率推定の裏付け不足によりA/B追加なし。既存28件確定済み（除外返還含む）。",
+      "lastRunAt": "2026-11-29T09:04:11+09:00",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/TodayRaceInfoTop",
-        "https://keibaodds.com/nar/2026-11-28"
+        "https://umasis.net/racecard_nar_20261129",
+        "https://keibagrant.jp/pdf/2026/20261129/051120261129.pdf",
+        "https://keibagrant.jp/pdf/2026/20261129/081120261129.pdf",
+        "https://www.youtube.com/watch?v=1YIFFB0kQc8"
       ]
     },
     "schemaVersion": 1,
