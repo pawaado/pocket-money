@@ -1542,18 +1542,17 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-11-29T11:02:45+09:00",
+      "lastSuccessfulWriteAt": "2026-11-29T02:59:42.508Z",
       "status": "ok",
-      "note": "東京・京都、水沢・金沢・帯広・高知・佐賀の開催情報を確認。公開予測・出馬表を確認したが、分析時点以前の時刻付き直近実オッズと信頼できる独立確率推定の組合せが確認できずA/B追加なし。既存28件は確定済み。",
-      "lastRunAt": "2026-11-29T11:02:45+09:00",
+      "note": "2026-11-29 東京・京都および帯広・水沢・金沢・高知・佐賀の公開開催・AI情報を確認。時刻付きオッズは08:25更新または前日値で、正午近辺の直近値と独立確率の照合不足。A/B追加なし。既存競馬28件は除外返還を含め確定済み。",
+      "lastRunAt": "2026-11-29T02:59:42.508Z",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://own.jra.jp/keiba/calendar2026/2026/11/1129.html",
-        "https://keibafact.jp/jra/2026-11-29/",
-        "https://keibalab.jp/db/race/",
-        "https://umasis.net/racecard_nar_20261129",
-        "https://keibaodds.com/nar/2026-11-29"
+        "https://www.jra.go.jp/keiba/calendar2026/2026/11/1129.html",
+        "https://keiba-data.jp/",
+        "https://ai-uma.com/day/20261129/",
+        "https://keiba-ai-odds.site/all-races-ai-jra/"
       ]
     },
     "schemaVersion": 1,
