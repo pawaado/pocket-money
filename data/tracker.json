@@ -1542,17 +1542,18 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-11-29T10:03:54+09:00",
+      "lastSuccessfulWriteAt": "2026-11-29T11:02:45+09:00",
       "status": "ok",
-      "note": "東京・京都、水沢・金沢・帯広・高知・佐賀の開催を確認。分析時点以前の時刻付き直近オッズと独立した確率推定の裏付け不足によりA/B追加なし。既存28件は結果確定済み（見送り・除外返還含む）。",
-      "lastRunAt": "2026-11-29T10:03:54+09:00",
+      "note": "東京・京都、水沢・金沢・帯広・高知・佐賀の開催情報を確認。公開予測・出馬表を確認したが、分析時点以前の時刻付き直近実オッズと信頼できる独立確率推定の組合せが確認できずA/B追加なし。既存28件は確定済み。",
+      "lastRunAt": "2026-11-29T11:02:45+09:00",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://jra.jp/kouza/yoko/2026/1129.pdf",
-        "https://www.keibalab.jp/db/race/",
-        "https://umadan.jp/races/nar/2026-11-29/mizusawa",
-        "https://umasis.net/racecard_nar_20261129"
+        "https://own.jra.jp/keiba/calendar2026/2026/11/1129.html",
+        "https://keibafact.jp/jra/2026-11-29/",
+        "https://keibalab.jp/db/race/",
+        "https://umasis.net/racecard_nar_20261129",
+        "https://keibaodds.com/nar/2026-11-29"
       ]
     },
     "schemaVersion": 1,
