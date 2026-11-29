@@ -1542,17 +1542,17 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-11-29T04:04:44Z",
+      "lastSuccessfulWriteAt": "2026-11-29T06:03:14.813Z",
       "status": "ok",
-      "note": "2026-11-29 東京・京都、帯広・水沢・金沢・高知・佐賀の開催と公開予想を確認。朝のオッズとAI勝率は取得したが、13時台の時刻付き直近オッズおよび独立した確率推定の照合不足のためA/B追加なし。既存確定記録を保持。",
-      "lastRunAt": "2026-11-29T04:04:44Z",
+      "note": "2026-11-29 東京・京都の開催、東京12R・京都12R発走予定、公開出馬表・予測を確認。時刻付き直近オッズと独立した確率推定の照合不足のため新規A/Bなし。地方開催は前回確認情報を参照、今回の直近オッズは未確認。既存28件は結果確定済み（見送り・返還含む）。",
+      "lastRunAt": "2026-11-29T06:03:14.813Z",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://www.jra.go.jp/keiba/calendar2026/2026/11/1129.html",
-        "https://keibaodds.com/nar/2026-11-29",
-        "https://kjkingdom.com/2026/11/29/ai-yosou-jra-2026-11-29/",
-        "https://www.keibalab.jp/db/race/"
+        "https://www.jra.go.jp/news/202611/112601.html",
+        "https://sports.yahoo.co.jp/keiba/race/denma/2605050812",
+        "https://keibafact.jp/jra/2026-11-29/",
+        "https://keibaodds.com/nar/2026-11-29"
       ]
     },
     "schemaVersion": 1,
