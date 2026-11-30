@@ -1542,16 +1542,16 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-11-29T08:56:37Z",
+      "lastSuccessfulWriteAt": "2026-11-30T00:04:15Z",
       "status": "ok",
-      "note": "2026-11-29 17:56 JST。JRA東京・京都は予定上終了。地方は帯広・水沢・金沢・高知・佐賀の開催を確認。公開出馬表に分析時刻より後の表示も混在し、時刻整合性のある直近オッズと独立確率推定を確保できずA/B追加なし。既存28件確定済み（除外返還含む）。",
-      "lastRunAt": "2026-11-29T08:56:37Z",
+      "note": "2026-11-30 09:04 JST。JRA東京再編開催（1R 9:50予定）、地方は水沢・大井・金沢・帯広。公開予測・オッズの観測時刻と独立確率推定の十分な検証ができずA/B追加なし。既存確定記録を保持。",
+      "lastRunAt": "2026-11-30T00:04:15Z",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://www.jra.go.jp/news/202611/112601.html",
-        "https://keibaodds.com/nar/2026-11-29",
-        "https://keiba.rakuten.co.jp/race_card/list/"
+        "https://jra.jp/news/202611/112301.html",
+        "https://own.jra.jp/keiba/calendar2026/2026/11/1130.html",
+        "https://keibafact.jp/nar/2026-11-30/"
       ]
     },
     "schemaVersion": 1,
