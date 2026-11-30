@@ -1528,17 +1528,16 @@
   ],
   "monitoring": {
     "stock": {
-      "lastRunAt": "2026-11-27T07:00:36.582Z",
-      "lastSuccessfulWriteAt": "2026-11-27T07:00:36.582Z",
+      "lastRunAt": "2026-11-30T06:58:52.810Z",
+      "lastSuccessfulWriteAt": "2026-11-30T06:58:52.810Z",
       "status": "ok",
       "candidateCount": 0,
       "openPositionCount": 0,
-      "note": "2026-11-27 JPX営業日。半導体・電機・非鉄・資源・商社・通信・小売等を調査。14:50時点の日経平均1147円高、半導体急騰と米短縮取引前の変動リスク、確定終値・支持抵抗・リスクリワードの検証不足から新規A見送り。保有Aなし。",
+      "note": "2026-11-30 JPX営業日。15時時点の日経平均+1259.94円、半導体・電機・非鉄主導の反発。銀行・通信・商社・自動車・医薬品等もADRと市況を確認したが、個別の確定終値・支持抵抗・リスクリワードを十分検証できず新規A見送り。保有Aなし。",
       "sources": [
-        "https://www.jpx.co.jp/calendar/index.html",
-        "https://s.minkabu.jp/news/4673631",
-        "https://s.minkabu.jp/news/4673446",
-        "https://s.minkabu.jp/stock/8058/news/4673523"
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
+        "https://s.kabutan.jp/news/n202611300739/",
+        "https://fx.minkabu.jp/news/385672"
       ]
     },
     "keiba": {
