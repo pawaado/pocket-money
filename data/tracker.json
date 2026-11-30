@@ -1542,16 +1542,16 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-11-30T00:04:15Z",
+      "lastSuccessfulWriteAt": "2026-11-30T00:58:00Z",
       "status": "ok",
-      "note": "2026-11-30 09:04 JST。JRA東京再編開催（1R 9:50予定）、地方は水沢・大井・金沢・帯広。公開予測・オッズの観測時刻と独立確率推定の十分な検証ができずA/B追加なし。既存確定記録を保持。",
-      "lastRunAt": "2026-11-30T00:04:15Z",
+      "note": "2026-11-30 09:58 JST。既存28件は結果確定済み。地方4場の開催表と公開AI予測を確認。公開モデルの金沢1R上位3頭の勝率合計110%など整合性に疑義があり、オッズ観測時刻も不明のためA追加なし。JRAの直近オッズは今回独立確認できず。B追加なし。",
+      "lastRunAt": "2026-11-30T00:58:00Z",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://jra.jp/news/202611/112301.html",
-        "https://own.jra.jp/keiba/calendar2026/2026/11/1130.html",
-        "https://keibafact.jp/nar/2026-11-30/"
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/TodayRaceInfoTop",
+        "https://keibafact.jp/nar/2026-11-30/",
+        "https://umadan.jp/races/nar/2026-11-30/mizusawa"
       ]
     },
     "schemaVersion": 1,
