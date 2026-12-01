@@ -1541,16 +1541,16 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-12-01T00:03:59Z",
+      "lastSuccessfulWriteAt": "2026-12-01T03:57:35Z",
       "status": "ok",
-      "note": "09:03 JST。NAR公式で水沢・大井・金沢36競走を確認。最初の発走11:45。公式単複オッズ取得不可、独立した確率推定未確認のためA/B追加なし。全レースのオッズ照合は未完了。既存28件確定済み（除外返還含む）。",
-      "lastRunAt": "2026-12-01T00:03:59Z",
+      "note": "12:57 JST。JRA開催なし、水沢・金沢・大井36競走の日程を照合。公開モデルの予測と取得時刻不明のオッズを確認したが、直近実オッズと独立した確率推定の十分な裏付けがなくA/B追加なし。全競走の直近オッズ照合は未完了。既存28件は結果確定済み（見送り・除外返還含む）。",
+      "lastRunAt": "2026-12-01T03:57:35Z",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/TodayRaceInfoTop",
-        "https://www.jra.go.jp/news/202511/111801.html",
-        "https://umanity.jp/racing/card.php?race_id=2026120136080304"
+        "https://umadan.jp/races/nar/2026-12-01/mizusawa",
+        "https://uma-x.jp/nar/20261201",
+        "https://keibafact.jp/nar/2026-12-01/"
       ]
     },
     "schemaVersion": 1,
