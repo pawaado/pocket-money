@@ -1542,16 +1542,16 @@
       ]
     },
     "keiba": {
-      "lastSuccessfulWriteAt": "2026-12-01T08:04:19Z",
+      "lastSuccessfulWriteAt": "2026-12-01T09:04:07Z",
       "status": "ok",
-      "note": "12月1日17時台 JST。水沢・金沢・大井の開催日程36競走と公開予想を確認。時刻付き直近実オッズと独立した確率推定の照合が不足しA/B追加なし。全競走のオッズ照合は未完了。既存記録保持。",
-      "lastRunAt": "2026-12-01T08:04:19Z",
+      "note": "12月1日18時台 JST。水沢・大井・金沢36競走の日程と公開予測を確認。時刻付き直近実オッズと確率推定の十分な照合ができずA/B追加なし。全競走のオッズ照合は未完了。既存購入記録は返還含め全件確定済み。",
+      "lastRunAt": "2026-12-01T09:04:07Z",
       "candidateCount": 0,
       "resultUpdateCount": 0,
       "sources": [
-        "https://uma-x.jp/nar/202612",
-        "https://keiba.rakuten.co.jp/race_card/list/",
-        "https://nar-keiba-ai-web.pages.dev/article/2026/12/01/"
+        "https://keirinodds.com/nar/2026-12-01",
+        "https://keibafact.jp/nar/2026-12-01/",
+        "https://uma-x.jp/nar/202612"
       ]
     },
     "schemaVersion": 1,
